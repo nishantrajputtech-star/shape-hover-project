@@ -1,0 +1,60 @@
+*{
+     margin: 0px;
+     padding: 0px;
+     box-sizing: border-box;
+   
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+
+}
+#main{
+    height: 100%;
+    width: 100%;
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.shape{
+    display: flex;
+    width: 200px;
+    height: 200px;
+    margin-top: 10px;
+    margin-left: 10px;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid black;
+}
+
+
+
+
+#circle{
+    border-radius: 50%;
+}
+
+#circle:hover{
+    background-color: yellow;
+}
+
+#square:hover{
+    background-color: rgb(67, 5, 253);
+
+}
+
+#dimond{
+    margin-top: 50px;
+    rotate: 45deg;
+}
+
+#dimond:hover{
+    background-color: rgb(247, 7, 47);
+}
+#dimond h1{
+    rotate: -45deg;
+
+}
